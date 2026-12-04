@@ -105,8 +105,7 @@ plt.show()
 - The image serves as the source for morphological processing.
 
 
-<img width="482" height="517" alt="image" src="https://github.com/user-attachments/assets/e666be15-b2d4-43f3-8044-741a9dee544e" />
-
+<img width="506" height="510" alt="image" src="https://github.com/user-attachments/assets/a31895d8-3e56-49b7-b68c-6e35ffeb803a" />
 
 
 ### Opening Operation
@@ -117,7 +116,7 @@ plt.show()
 - Thin protrusions and isolated pixels are eliminated.
 - Object boundaries become smoother.
 
-<img width="399" height="284" alt="image" src="https://github.com/user-attachments/assets/99da3bbf-7aea-4c54-8fa3-cd58d45549f2" />
+<img width="490" height="512" alt="image" src="https://github.com/user-attachments/assets/5ae9e4cd-2587-4b60-8dd1-2384d5f82a10" />
 
 
 ### Closing Operation
@@ -129,10 +128,9 @@ plt.show()
 - Object boundaries become more continuous.
 
 
-<img width="487" height="532" alt="image" src="https://github.com/user-attachments/assets/6f226a21-0edd-4377-b499-a5d17fc8d1f6" />
+<img width="507" height="506" alt="image" src="https://github.com/user-attachments/assets/f07a0b94-03cf-4b85-947a-a481db5e8edb" />
 
 
 ## Result
 
 Thus, the morphological operations **Opening** and **Closing** are successfully implemented using OpenCV. 
-(https://github.com/vishwajithpremkumar-create/Record-IMPLEMENTATION-OF-OPENING-AND-CLOSING.git)
